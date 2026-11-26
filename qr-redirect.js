@@ -15,7 +15,7 @@
 
   var CONFIG = {
     android: "https://play.google.com/store/apps/details?id=com.danhbacald.app&hl=vi",
-    ios: "https://apps.apple.com/vn/app/danh-b%E1%BA%A1-c%C3%B4ng-an-l%C3%A2m-%C4%91%E1%BB%93ng/id6757072784?l=vi",
+    ios: "https://apps.apple.com/vn/app/danh-b%E1%BA%A1-cat-l%C3%A2m-%C4%91%E1%BB%93ng/id6757072784",
     // Dán URL Web App của Google Apps Script vào đây (kết thúc bằng /exec). Để trống = không ghi log.
     logUrl: "https://script.google.com/macros/s/AKfycbwhJnUGekcvdG1H4eUxZCRNOy003-UUJVd21MkKovm6768RQX8KVAixlv8FVvyEdUId/exec",
     // Chỉ tự chuyển hướng khi link có tham số này (link trong mã QR).
@@ -128,7 +128,7 @@
         keepalive: true, // vẫn gửi được dù trang đã chuyển đi
         headers: { "Content-Type": "text/plain;charset=utf-8" },
         body: JSON.stringify(data)
-      }).catch(function () {});
+      }).catch(function () { });
       return Promise.race([req, timeout(CONFIG.maxWait)]);
     });
   }
